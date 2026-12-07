@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>NOIR — Modern dining, Zamalek Cairo</title>
+    <meta name="description" content="NOIR is a modern dining room in Zamalek, Cairo. Charcoal, butter and a little smoke, from noon until one in the morning." />
+    <meta name="theme-color" content="#F2EDE3" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('noir.theme');
+          if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.dataset.theme = t;
+          var l = localStorage.getItem('noir.lang') || 'en';
+          document.documentElement.lang = l === 'ar' ? 'ar' : 'en';
+          document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DJ01QN7Z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-1wDCDJsv.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
